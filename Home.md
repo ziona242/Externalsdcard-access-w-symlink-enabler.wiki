@@ -1,5 +1,7 @@
 Welcome to the Externalsdcard-access-w-symlink-enabler wiki!
- (https://cdn.pixabay.com/photo/2020/01/31/23/15/robot-4809182_1280.jpg)
+ 
+![](https://cdn.pixabay.com/photo/2020/01/31/23/15/robot-4809182_1280.jpg)
+(https://cdn.pixabay.com/photo/2020/01/31/23/15/robot-4809182_1280.jpg)
 
 ###### UPGRADED MAGISK VERSION #######
 
